@@ -1,0 +1,1153 @@
+{
+  "artists": [
+    {
+      "name": "グットクルー",
+      "x": "https://x.com/gootcrew_",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A001",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "NORMiL",
+      "x": "https://x.com/NORMiL_official",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "ノーミル"
+      ],
+      "master_artist_id": "ART-000076",
+      "event_artist_id": "STORM-A002",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "IWI!",
+      "x": "https://x.com/iwi_idol",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A003",
+      "x_status": "user_confirmed",
+      "name_review_required": false
+    },
+    {
+      "name": "このアイドルはフィクションです。",
+      "x": "https://x.com/idol_fiction",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "このあいどるはふぃくしょんです"
+      ],
+      "master_artist_id": "ART-000180",
+      "event_artist_id": "STORM-A004",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "LiVREAL",
+      "x": "https://x.com/LiVREALofficial",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "リブリアル"
+      ],
+      "master_artist_id": "ART-000143",
+      "event_artist_id": "STORM-A005",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "BUNGEE GUM.",
+      "x": "https://x.com/bungeegum_staff",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A006",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "iCONiQ",
+      "x": "https://x.com/iCONiQ_official",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "アイコニック"
+      ],
+      "master_artist_id": "ART-000089",
+      "event_artist_id": "STORM-A007",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "アイドルキャリア",
+      "x": "https://x.com/idolcareer25",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000308",
+      "event_artist_id": "STORM-A008",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "wonder channel",
+      "x": "https://x.com/_wonderchannel",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A009",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "KAIJU ON THE STAGE",
+      "x": "https://x.com/kaiju_staff",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "カイジュウオンザステージ"
+      ],
+      "master_artist_id": "ART-000146",
+      "event_artist_id": "STORM-A010",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "MOMENT COLLECTION",
+      "x": "https://x.com/MOCOLE_official",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "モーメントコレクション"
+      ],
+      "master_artist_id": "ART-000077",
+      "event_artist_id": "STORM-A011",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "Aurora",
+      "x": "https://x.com/Aurora_OFC__",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "オーロラ"
+      ],
+      "master_artist_id": "ART-000141",
+      "event_artist_id": "STORM-A012",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "UNDO",
+      "x": "https://x.com/UNDO_Official",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "アンドゥ"
+      ],
+      "master_artist_id": "ART-000174",
+      "event_artist_id": "STORM-A013",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "LAST PiECE",
+      "x": "https://x.com/lastpiece__info",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "ラストピース"
+      ],
+      "master_artist_id": "ART-000061",
+      "event_artist_id": "STORM-A014",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "フィルフェリーチェ",
+      "x": "https://x.com/fulufuli_info",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "フルフリ"
+      ],
+      "master_artist_id": "ART-000097",
+      "event_artist_id": "STORM-A015",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "君と青",
+      "x": "https://x.com/kimiao_JPN",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "きみとあお"
+      ],
+      "master_artist_id": "ART-000280",
+      "event_artist_id": "STORM-A016",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "UNION FLEUR",
+      "x": "https://x.com/unionfleur_OFC",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "ユニオンフルール"
+      ],
+      "master_artist_id": "ART-000150",
+      "event_artist_id": "STORM-A017",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "KimiTrial",
+      "x": "https://x.com/kimitrial",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A018",
+      "x_status": "user_confirmed",
+      "name_review_required": false
+    },
+    {
+      "name": "らぶららら",
+      "x": "https://x.com/LoveRalala",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A019",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "LIE LILIE",
+      "x": "https://x.com/LIELILIEOFFCIAL",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000454",
+      "event_artist_id": "STORM-A020",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "ミライズ",
+      "x": "https://x.com/merise_info",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A021",
+      "x_status": "public_source_matched",
+      "name_review_required": true
+    },
+    {
+      "name": "Spiralia",
+      "x": "https://x.com/spiralia_info",
+      "reading": "スピラリア",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000172",
+      "event_artist_id": "STORM-A022",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "&CUTE",
+      "x": "https://x.com/andcute_idol",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "アンドキュート"
+      ],
+      "master_artist_id": "ART-000271",
+      "event_artist_id": "STORM-A023",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "ネロ",
+      "x": "https://x.com/nero_offcial",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A024",
+      "x_status": "user_confirmed",
+      "name_review_required": false
+    },
+    {
+      "name": "オカシリゾート",
+      "x": "https://x.com/okashi_staff",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000081",
+      "event_artist_id": "STORM-A025",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "MAKE ONE",
+      "x": "https://x.com/MAKEONE_info",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "メイクワン"
+      ],
+      "master_artist_id": "ART-000247",
+      "event_artist_id": "STORM-A026",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "玉響storage",
+      "x": "https://x.com/tamayurastorage",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A027",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "わんだふるぱれーど！",
+      "x": "https://x.com/ship_wanpare",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A028",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "スプスラッシュ",
+      "x": "https://x.com/spslashofficial",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000067",
+      "event_artist_id": "STORM-A029",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "Re:IDOL",
+      "x": "https://x.com/ReIDOL_info",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A030",
+      "x_status": "source_post",
+      "name_review_required": false
+    },
+    {
+      "name": "MiX BeRRY",
+      "x": "https://x.com/MiXBeRRY_idol",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000442",
+      "event_artist_id": "STORM-A031",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "Kitty_z",
+      "x": "https://x.com/Kitty_z_idol",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A032",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "HERO CHARM",
+      "x": "https://x.com/hero_charm",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "ヒーローチャーム"
+      ],
+      "master_artist_id": "ART-000126",
+      "event_artist_id": "STORM-A033",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "ラビットビット",
+      "x": "https://x.com/rabbitbit2022",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A034",
+      "x_status": "user_confirmed",
+      "name_review_required": false
+    },
+    {
+      "name": "LOVE 9 LOVE",
+      "x": "https://x.com/LOVE9LOVE_info",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000457",
+      "event_artist_id": "STORM-A035",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "KissBee",
+      "x": "https://x.com/CUG_kissbee",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": null,
+      "event_artist_id": "STORM-A036",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "MEOWMEW",
+      "x": "https://x.com/MEOWMEWofficial",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000492",
+      "event_artist_id": "STORM-A037",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "CAL&RES",
+      "x": "https://x.com/calresofficial",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [],
+      "master_artist_id": "ART-000447",
+      "event_artist_id": "STORM-A038",
+      "x_status": "public_source_matched",
+      "name_review_required": false
+    },
+    {
+      "name": "My_Stage",
+      "x": "https://x.com/My_Stage_",
+      "reading": "マイステージ",
+      "aliases": [
+        "まいすて"
+      ],
+      "search_candidates": [],
+      "master_artist_id": "ART-000002",
+      "event_artist_id": "STORM-A039",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "MATE×MATE!",
+      "x": "https://x.com/matemate_info",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "メイトメイト",
+        "まてまて"
+      ],
+      "master_artist_id": "ART-000087",
+      "event_artist_id": "STORM-A040",
+      "x_status": "inherited",
+      "name_review_required": false
+    },
+    {
+      "name": "As a Cutie Pomeranian",
+      "x": "https://x.com/aacp_official",
+      "reading": "",
+      "aliases": [],
+      "search_candidates": [
+        "アズアキューティーポメラニアン",
+        "ポメラニアン"
+      ],
+      "master_artist_id": "ART-000100",
+      "event_artist_id": "STORM-A041",
+      "x_status": "inherited",
+      "name_review_required": false
+    }
+  ],
+  "live": [
+    {
+      "name": "グットクルー",
+      "place": "浅草橋ヒューリックホール",
+      "start": 600,
+      "end": 615
+    },
+    {
+      "name": "NORMiL",
+      "place": "浅草橋ヒューリックホール",
+      "start": 615,
+      "end": 630
+    },
+    {
+      "name": "IWI!",
+      "place": "浅草橋ヒューリックホール",
+      "start": 630,
+      "end": 645
+    },
+    {
+      "name": "このアイドルはフィクションです。",
+      "place": "浅草橋ヒューリックホール",
+      "start": 645,
+      "end": 660
+    },
+    {
+      "name": "LiVREAL",
+      "place": "浅草橋ヒューリックホール",
+      "start": 660,
+      "end": 675
+    },
+    {
+      "name": "BUNGEE GUM.",
+      "place": "浅草橋ヒューリックホール",
+      "start": 675,
+      "end": 690
+    },
+    {
+      "name": "iCONiQ",
+      "place": "浅草橋ヒューリックホール",
+      "start": 690,
+      "end": 705
+    },
+    {
+      "name": "アイドルキャリア",
+      "place": "浅草橋ヒューリックホール",
+      "start": 705,
+      "end": 720
+    },
+    {
+      "name": "wonder channel",
+      "place": "浅草橋ヒューリックホール",
+      "start": 725,
+      "end": 740
+    },
+    {
+      "name": "KAIJU ON THE STAGE",
+      "place": "浅草橋ヒューリックホール",
+      "start": 740,
+      "end": 755
+    },
+    {
+      "name": "MOMENT COLLECTION",
+      "place": "浅草橋ヒューリックホール",
+      "start": 755,
+      "end": 770
+    },
+    {
+      "name": "Aurora",
+      "place": "浅草橋ヒューリックホール",
+      "start": 770,
+      "end": 785
+    },
+    {
+      "name": "UNDO",
+      "place": "浅草橋ヒューリックホール",
+      "start": 785,
+      "end": 800
+    },
+    {
+      "name": "LAST PiECE",
+      "place": "浅草橋ヒューリックホール",
+      "start": 800,
+      "end": 815
+    },
+    {
+      "name": "フィルフェリーチェ",
+      "place": "浅草橋ヒューリックホール",
+      "start": 815,
+      "end": 830
+    },
+    {
+      "name": "君と青",
+      "place": "浅草橋ヒューリックホール",
+      "start": 835,
+      "end": 850
+    },
+    {
+      "name": "UNION FLEUR",
+      "place": "浅草橋ヒューリックホール",
+      "start": 855,
+      "end": 870
+    },
+    {
+      "name": "KimiTrial",
+      "place": "浅草橋ヒューリックホール",
+      "start": 870,
+      "end": 885
+    },
+    {
+      "name": "らぶららら",
+      "place": "浅草橋ヒューリックホール",
+      "start": 885,
+      "end": 900
+    },
+    {
+      "name": "LIE LILIE",
+      "place": "浅草橋ヒューリックホール",
+      "start": 900,
+      "end": 915
+    },
+    {
+      "name": "ミライズ",
+      "place": "浅草橋ヒューリックホール",
+      "start": 915,
+      "end": 930
+    },
+    {
+      "name": "Spiralia",
+      "place": "浅草橋ヒューリックホール",
+      "start": 930,
+      "end": 945
+    },
+    {
+      "name": "&CUTE",
+      "place": "浅草橋ヒューリックホール",
+      "start": 945,
+      "end": 960
+    },
+    {
+      "name": "ネロ",
+      "place": "浅草橋ヒューリックホール",
+      "start": 960,
+      "end": 975
+    },
+    {
+      "name": "オカシリゾート",
+      "place": "浅草橋ヒューリックホール",
+      "start": 980,
+      "end": 995
+    },
+    {
+      "name": "MAKE ONE",
+      "place": "浅草橋ヒューリックホール",
+      "start": 995,
+      "end": 1010
+    },
+    {
+      "name": "玉響storage",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1010,
+      "end": 1025
+    },
+    {
+      "name": "わんだふるぱれーど！",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1025,
+      "end": 1040
+    },
+    {
+      "name": "スプスラッシュ",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1040,
+      "end": 1055
+    },
+    {
+      "name": "Re:IDOL",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1055,
+      "end": 1070
+    },
+    {
+      "name": "MiX BeRRY",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1070,
+      "end": 1085
+    },
+    {
+      "name": "Kitty_z",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1085,
+      "end": 1100
+    },
+    {
+      "name": "HERO CHARM",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1100,
+      "end": 1120
+    },
+    {
+      "name": "ラビットビット",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1125,
+      "end": 1145
+    },
+    {
+      "name": "LOVE 9 LOVE",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1145,
+      "end": 1165
+    },
+    {
+      "name": "KissBee",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1165,
+      "end": 1185
+    },
+    {
+      "name": "MEOWMEW",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1185,
+      "end": 1205
+    },
+    {
+      "name": "CAL&RES",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1205,
+      "end": 1225
+    },
+    {
+      "name": "My_Stage",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1225,
+      "end": 1245
+    },
+    {
+      "name": "MATE×MATE!",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1245,
+      "end": 1265
+    },
+    {
+      "name": "As a Cutie Pomeranian",
+      "place": "浅草橋ヒューリックホール",
+      "start": 1265,
+      "end": 1285
+    }
+  ],
+  "meet": [
+    {
+      "name": "グットクルー",
+      "place": "A",
+      "start": 620,
+      "end": 680,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "NORMiL",
+      "place": "B",
+      "start": 635,
+      "end": 695,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "IWI!",
+      "place": "C",
+      "start": 650,
+      "end": 710,
+      "booth_label": "C",
+      "meet_kind": "parallel",
+      "official_booth": "C",
+      "after_show": false
+    },
+    {
+      "name": "このアイドルはフィクションです。",
+      "place": "D",
+      "start": 665,
+      "end": 725,
+      "booth_label": "D",
+      "meet_kind": "parallel",
+      "official_booth": "D",
+      "after_show": false
+    },
+    {
+      "name": "LiVREAL",
+      "place": "E",
+      "start": 680,
+      "end": 740,
+      "booth_label": "E",
+      "meet_kind": "parallel",
+      "official_booth": "E",
+      "after_show": false
+    },
+    {
+      "name": "BUNGEE GUM.",
+      "place": "A",
+      "start": 695,
+      "end": 755,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "iCONiQ",
+      "place": "B",
+      "start": 710,
+      "end": 770,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "アイドルキャリア",
+      "place": "C",
+      "start": 725,
+      "end": 785,
+      "booth_label": "C",
+      "meet_kind": "parallel",
+      "official_booth": "C",
+      "after_show": false
+    },
+    {
+      "name": "wonder channel",
+      "place": "D",
+      "start": 745,
+      "end": 805,
+      "booth_label": "D",
+      "meet_kind": "parallel",
+      "official_booth": "D",
+      "after_show": false
+    },
+    {
+      "name": "KAIJU ON THE STAGE",
+      "place": "E",
+      "start": 760,
+      "end": 820,
+      "booth_label": "E",
+      "meet_kind": "parallel",
+      "official_booth": "E",
+      "after_show": false
+    },
+    {
+      "name": "MOMENT COLLECTION",
+      "place": "A",
+      "start": 775,
+      "end": 835,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "Aurora",
+      "place": "B",
+      "start": 790,
+      "end": 850,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "UNDO",
+      "place": "C",
+      "start": 805,
+      "end": 865,
+      "booth_label": "C",
+      "meet_kind": "parallel",
+      "official_booth": "C",
+      "after_show": false
+    },
+    {
+      "name": "LAST PiECE",
+      "place": "D",
+      "start": 820,
+      "end": 880,
+      "booth_label": "D",
+      "meet_kind": "parallel",
+      "official_booth": "D",
+      "after_show": false
+    },
+    {
+      "name": "フィルフェリーチェ",
+      "place": "E",
+      "start": 835,
+      "end": 895,
+      "booth_label": "E",
+      "meet_kind": "parallel",
+      "official_booth": "E",
+      "after_show": false
+    },
+    {
+      "name": "君と青",
+      "place": "A",
+      "start": 855,
+      "end": 915,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "UNION FLEUR",
+      "place": "B",
+      "start": 875,
+      "end": 935,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "KimiTrial",
+      "place": "C",
+      "start": 890,
+      "end": 950,
+      "booth_label": "C",
+      "meet_kind": "parallel",
+      "official_booth": "C",
+      "after_show": false
+    },
+    {
+      "name": "らぶららら",
+      "place": "D",
+      "start": 905,
+      "end": 965,
+      "booth_label": "D",
+      "meet_kind": "parallel",
+      "official_booth": "D",
+      "after_show": false
+    },
+    {
+      "name": "LIE LILIE",
+      "place": "E",
+      "start": 920,
+      "end": 980,
+      "booth_label": "E",
+      "meet_kind": "parallel",
+      "official_booth": "E",
+      "after_show": false
+    },
+    {
+      "name": "ミライズ",
+      "place": "A",
+      "start": 935,
+      "end": 995,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "Spiralia",
+      "place": "B",
+      "start": 950,
+      "end": 1010,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "&CUTE",
+      "place": "C",
+      "start": 965,
+      "end": 1025,
+      "booth_label": "C",
+      "meet_kind": "parallel",
+      "official_booth": "C",
+      "after_show": false
+    },
+    {
+      "name": "ネロ",
+      "place": "D",
+      "start": 980,
+      "end": 1040,
+      "booth_label": "D",
+      "meet_kind": "parallel",
+      "official_booth": "D",
+      "after_show": false
+    },
+    {
+      "name": "オカシリゾート",
+      "place": "E",
+      "start": 1000,
+      "end": 1060,
+      "booth_label": "E",
+      "meet_kind": "parallel",
+      "official_booth": "E",
+      "after_show": false
+    },
+    {
+      "name": "MAKE ONE",
+      "place": "A",
+      "start": 1015,
+      "end": 1075,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "玉響storage",
+      "place": "B",
+      "start": 1030,
+      "end": 1090,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "わんだふるぱれーど！",
+      "place": "C",
+      "start": 1045,
+      "end": 1105,
+      "booth_label": "C",
+      "meet_kind": "parallel",
+      "official_booth": "C",
+      "after_show": false
+    },
+    {
+      "name": "スプスラッシュ",
+      "place": "D",
+      "start": 1060,
+      "end": 1120,
+      "booth_label": "D",
+      "meet_kind": "parallel",
+      "official_booth": "D",
+      "after_show": false
+    },
+    {
+      "name": "Re:IDOL",
+      "place": "E",
+      "start": 1075,
+      "end": 1135,
+      "booth_label": "E",
+      "meet_kind": "parallel",
+      "official_booth": "E",
+      "after_show": false
+    },
+    {
+      "name": "MiX BeRRY",
+      "place": "A",
+      "start": 1090,
+      "end": 1150,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "Kitty_z",
+      "place": "B",
+      "start": 1105,
+      "end": 1165,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "HERO CHARM",
+      "place": "C",
+      "start": 1125,
+      "end": 1185,
+      "booth_label": "C",
+      "meet_kind": "parallel",
+      "official_booth": "C",
+      "after_show": false
+    },
+    {
+      "name": "ラビットビット",
+      "place": "D",
+      "start": 1150,
+      "end": 1210,
+      "booth_label": "D",
+      "meet_kind": "parallel",
+      "official_booth": "D",
+      "after_show": false
+    },
+    {
+      "name": "LOVE 9 LOVE",
+      "place": "E",
+      "start": 1170,
+      "end": 1230,
+      "booth_label": "E",
+      "meet_kind": "parallel",
+      "official_booth": "E",
+      "after_show": false
+    },
+    {
+      "name": "KissBee",
+      "place": "A",
+      "start": 1190,
+      "end": 1250,
+      "booth_label": "A",
+      "meet_kind": "parallel",
+      "official_booth": "A",
+      "after_show": false
+    },
+    {
+      "name": "MEOWMEW",
+      "place": "B",
+      "start": 1210,
+      "end": 1270,
+      "booth_label": "B",
+      "meet_kind": "parallel",
+      "official_booth": "B",
+      "after_show": false
+    },
+    {
+      "name": "CAL&RES",
+      "place": "終演後",
+      "start": 1290,
+      "end": 1350,
+      "booth_label": "",
+      "meet_kind": "after_show",
+      "official_booth": null,
+      "after_show": true
+    },
+    {
+      "name": "My_Stage",
+      "place": "終演後",
+      "start": 1290,
+      "end": 1350,
+      "booth_label": "",
+      "meet_kind": "after_show",
+      "official_booth": null,
+      "after_show": true
+    },
+    {
+      "name": "MATE×MATE!",
+      "place": "終演後",
+      "start": 1290,
+      "end": 1350,
+      "booth_label": "",
+      "meet_kind": "after_show",
+      "official_booth": null,
+      "after_show": true
+    },
+    {
+      "name": "As a Cutie Pomeranian",
+      "place": "終演後",
+      "start": 1290,
+      "end": 1350,
+      "booth_label": "",
+      "meet_kind": "after_show",
+      "official_booth": null,
+      "after_show": true
+    }
+  ]
+}
